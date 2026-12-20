@@ -337,7 +337,12 @@ a {
   border-radius: 50%;
 }
 
-@media only screen and (max-width: 420px) {
+@media only screen and (max-width: 450px) {
+  body {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
   .card iframe {
     height: 1400px;
   }
@@ -364,12 +369,17 @@ a {
      gap: 5px;
   }
   .navbar a {
-    font-size: 12px;
+    font-size: 14px;
     padding: 5px;
   }
 }
 
 @media only screen and (max-width: 300px) {
+  body {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
   #countdown-title {
     font-size: 16px;
   }
@@ -390,6 +400,14 @@ a {
   }
   .result p {
     font-size: 12px;
+  }
+
+  .navbar {
+     gap: 4px;
+  }
+  .navbar a {
+    font-size: 11px;
+    padding: 4px;
   }
 
 }
