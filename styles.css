@@ -337,6 +337,10 @@ a {
   border-radius: 50%;
 }
 
+.poem {
+  text-align: center;
+}
+
 @media only screen and (max-width: 450px) {
   body {
     padding-left: 15px;
