@@ -212,6 +212,27 @@ a {
   background-color: rgb(241, 241, 241);
 }
 
+.up-arrow {
+  border: 0;
+  color: #784610;
+  background: none;
+  font-size: 15px;
+  text-align: center;
+  display: block;
+  margin: 0;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.card.only-button {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.card.bottom-button {
+  padding-bottom: 6px;
+}
 
 #footer {
   margin-top: 50px;
