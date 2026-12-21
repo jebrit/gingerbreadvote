@@ -144,9 +144,10 @@ a {
   display: none;
 }
 .card iframe {
-  height: 1200px;
+  height: 1100px;
   width: 100%;
   max-width: 100%;
+  min-width: 100%;
   margin: 0;
   padding: 0;
 }
@@ -348,7 +349,7 @@ a {
   }
 
   .card iframe {
-    height: 1400px;
+    height: 1200px;
   }
   .card-title {
     /* padding-left: 18px; */
@@ -384,6 +385,10 @@ a {
     padding-right: 10px;
   }
 
+  .card iframe {
+    height: 1300px;
+  }
+
   #countdown-title {
     font-size: 16px;
   }
@@ -414,4 +419,10 @@ a {
     padding: 4px;
   }
 
+}
+
+@media only screen and (max-width: 250px) {
+  .card iframe {
+    height: 1700px;
+  }
 }

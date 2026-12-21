@@ -47,9 +47,9 @@
             <img id="snow-animation" src="/assets/snow-animation.svg"/>
             <div class="centered-overlay">
                 <div>
-                    <h2 id="countdown-title">VOTING OPENS SOON</h2>
+                    <h2 id="countdown-title">VOTING OPEN</h2>
                 </div>
-                <!-- <div id="countdown">
+                <div id="countdown">
                     <div class="countdown-block">
                         <p id="days" class="countdown-digit"></p>
                         <p class="countdown-label">DAYS</p>
@@ -66,13 +66,13 @@
                         <p id="seconds" class="countdown-digit"></p>
                         <p class="countdown-label">SECONDS</p>
                     </div>
-                </div> -->
+                </div>
             </div>
             <div class="main-info">
                 <h1 id="title">Gingerbread Competition 2026</h1>
                 <p class="subtext">A Britton Family Christmas Tradition</p>
                 <p>It's time for our annual gingerbread house competition!
-                    This year's theme is 'Christmas Around the World!'
+                    This year's theme is <strong>Christmas Around the World</strong>!
                     For maximum difficulty and festivity, every entry must be composed entirely of edible materials.
                     <br><br>
                     We'd love for you to participate in our tradition!
@@ -241,6 +241,10 @@
 
         </div>
 
+        <div class="card">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf7rY3z-S9I6ccdX51cfdgTPsFVYadOsTlD7qs1b7rsQ0a8Hg/viewform?embedded=true" width="100%" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        </div>
+
         <div id="footer">
             <p>gingerbreadvote &copy; 2022-2026  |  <a href="https://github.com/jebrit/gingerbreadvote" target="_blank">source</a> </p>
         </div>
@@ -248,7 +252,7 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            // start_countdown("2027-01-01T05:00:00.000+00:00");
+            start_countdown("2027-01-01T05:00:00.000+00:00");
             randomize_entries();
         });
     </script>
