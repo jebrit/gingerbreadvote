@@ -53,17 +53,15 @@ function move_slideshow(label, direction=null, target=null) {
   } else if (new_image_index >= image_list_elements.length) {
     new_image_index = 0;
   }
-  let matching_src = "";
   for (let i = 0; i < image_list_elements.length; i++) {
     if (i == new_image_index) {
       image_list_elements[i].classList.add("selected-image");
-      matching_src = image_list_elements[i].src;
     } else {
       image_list_elements[i].classList.remove("selected-image");
     }
   }
   for (let i = 0; i < main_image_elements.length; i++) {
-    if (main_image_elements[i].src == matching_src) {
+    if (i == new_image_index) {
       main_image_elements[i].classList.add("shown");
     } else {
       main_image_elements[i].classList.remove("shown");
